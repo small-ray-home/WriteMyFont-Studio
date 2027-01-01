@@ -1,0 +1,11 @@
+{
+  "name": "writemyfont-studio",
+  "version": "1.0.0",
+  "description": "WriteMyFont Studio — TeFont-inspired offline PWA handwriting font creator based on ButTaiwan/writemyfont",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "test:otf": "node --input-type=module -e \"import fs from 'fs'; console.log('See README for verification command.')\""
+  },
+  "license": "MIT"
+}
